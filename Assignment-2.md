@@ -34,7 +34,7 @@ The submission must also follow the guideline below:
 5. Record the implementation of the system and upload to YouTube. The video presentation MUST be in English (without the music) and not more than 10 minutes.  Then add the link to your `Readme.md`.
 6. Write all references at your `Readme.md`.
 7. To confirm the submission, paste your Assignment-2 REPOSITORY link at the issue below:    
-https://github.com/STIW3054-A182/Individual_Assignments/issues/3
+   https://github.com/STIW3054-A182/Assignments/issues/3
 
 ## `Readme.md` STRUCTURE (One Page ONLY)
 
