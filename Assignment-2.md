@@ -30,7 +30,8 @@ The submission must also follow the guideline below:
 1. All source codes must be uploaded to your GitHub repository.
 2. The result/output must be displayed at your `Readme.md`.
 3. Generate UML Class Diagram using ObjectAid UML Explorer (http://www.objectaid.com/) and then add the diagram to your `Readme.md`.
-4. Generate XML file using Metrics 1.3.8 (http://metrics2.sourceforge.net/) and then upload the file to your GitHub repository (the same repo with the source codes at the root directory same as `Readme.md`).
+4. Generate XML file using Metrics 1.3.8 (http://metrics2.sourceforge.net/) and then upload the file to your GitHub repository (the same repo with the source codes at the root directory same as `Readme.md`) using the following format:
+>MatricNo.xml (Example: 123456.xml)
 5. Record the implementation of the system and upload to YouTube. The video presentation MUST be in English (without the music) and not more than 10 minutes.  Then add the link to your `Readme.md`.
 6. Write all references at your `Readme.md`.
 7. To confirm the submission, paste your Assignment-2 REPOSITORY link at the issue below:    
