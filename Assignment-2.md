@@ -12,10 +12,10 @@ You are required to develop a small system using __MAVEN__ and __Java__ programm
    * Thread-1: Calculate the total number of courses.
    * Thread-2: Calculate the total number of days.
    * Thread-3: List of courses from SOC.
-   * Thread-4: Calculate the number of couses from SOC
-   * Thread-5: Display the inforamtion of STIW3054 (Bil, Code, Course, date and time).
+   * Thread-4: Calculate the number of courses from SOC
+   * Thread-5: Display the information of STIW3054 (Bil, Code, Course, date and time).
 
-3. Result of Thread-3 MUST be displayed after completing Thread-4.
+3. The result of Thread-3 MUST be displayed after completing Thread-4.
    
 4. Use __TWO (2)__ seconds time interval between each output.
    
@@ -49,16 +49,16 @@ The submission must also follow the guideline below:
 ## CONTENT OF THE PRESENTATION:
 
 1. Structure of your project.
-2. Quick review of the files.
+2. A quick review of the files.
 3. Example of the output.
-4. How to generate xml file from Metrics 1.3.8.
-5. How to generate class diagram using ObjectAid UML Explorer
+4. How to generate the XML file from Metrics 1.3.8.
+5. How to generate a class diagram using ObjectAid UML Explorer
 
 ## EVALUATION:
 
 The marks will be given based on the:
 1. The quality of the system.
-2. Correctness of the results.
+2. The correctness of the results.
 3. UML Class Diagram.
 4. Video Presentation.
 5. List of the references.
