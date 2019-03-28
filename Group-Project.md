@@ -3,24 +3,24 @@
 
 ## INSTRUCTION:
 
-You are required to develop a real-time system using Java programming language (Maven). The system should be able to:
+You are required to develop a real-time system using the Java programming language (Maven). The system should be able to:
 
 ### Check URLs:
 1. Read URLs from a text file. For the testing purposes, download the `URL.txt` from the link below:  
    https://github.com/STIW3054-A182/Assignments/blob/master/URL.txt
-2. The `path` and `file name` MUST be read from properties file.
-3. If the links not exist (invalid link), all the error links must be stored in **log files**.
+2. The `path` and `filename` MUST be read from the properties file.
+3. If the links did not exist (invalid link), all the error links must be stored in **log files**.
 4. Then display all the valid links.
 5. Each link will be validated using a thread (eg: 14 links = 14 threads).
 6. Assign the threads based on the number of processors in your machine.
-7. If the validating process take more than 1 minute, that process will be terminated. The terminated links will be stored in **log files**.
+7. If the validating process takes more than 1 minute, that process will be terminated. The terminated links will be stored in **log files**.
 
+---
 ### Count the number of players:
 
 1. Count the total players for each category.
 2. If the player in each category less than 1, then the link is considered invalid and store the link into **log files**.
 3. Count all the players based on the valid links.
-
 
 Example of the output is shown below:
 
@@ -32,12 +32,12 @@ Example of the output is shown below:
 | ...      | ...   |
 | TOTAL    | xxxx  |
 
+---
 ### Display statistics
 
 1. Count the total players for each state by category.
 2. Count the total players for each state.
 3. Count all the players.
-
 
 Example of the output is shown below:
 
@@ -55,10 +55,10 @@ Example of the output is shown below:
 |             | TOTAL    | XXX   |
 | GRAND TOTAL |          | XXX   |
 
-
+---
 ### Display all players from KEDAH:
 
-1. The `KEDAH` keyword MUST be read from properties file.
+1. The `KEDAH` keyword MUST be read from the properties file.
 2. Sort the result based on the winning points and category.
 
 Example of the output is shown below:
@@ -71,10 +71,10 @@ Example of the output is shown below:
 | 22 | 24  | Teh Rui Zhe                 | 1377 | KEDAH | 4.5 | U16L     |
 | .. | ..  | ...                         | ..   | ..    | ..  | ..       |
 
-
+---
 ### Display all `TOP 3` players from each category.
 
-1. The value of 3 MUST be read from properties file.
+1. The value of 3 MUST be read from the properties file.
    
 Example of the output is shown below:
 
@@ -96,6 +96,7 @@ Example of the output is shown below:
 
 ##### .....
 
+---
 ### Count the winning points:
 
 1. Count the total points for each state by category.
@@ -118,11 +119,12 @@ Example of the output is shown below:
 |             | TOTAL    | XXX   |
 | GRAND TOTAL |          | XXX   |
 
-
+---
 ### NOTES:
 1. Each category will be executed using a thread (eg: 14 links = 14 threads).
 2. Assign the threads based on the number of processors in your machine.
 
+---
 ### Example of properties file:
 
 ```
@@ -136,7 +138,7 @@ top=3
 ##### Reference:
 https://www.mkyong.com/java/java-properties-file-examples/
 
-
+---
 ## SUBMISSION:
 
 The project must be submitted to the group’s repository based on the guideline below:
@@ -154,7 +156,7 @@ The project must be submitted to the group’s repository based on the guideline
    https://github.com/STIW3054-A182/Assignments/issues/4
    
 
-## `Readme.md` STRUCTURE (One Page ONLY)
+## `Readme.md` STRUCTURE
 
 1. Group Info
 2. Introduction
@@ -189,6 +191,7 @@ The marks will be given based on the:
 5. UML Class Diagram.
 6. Video Presentation.
 7. List of the references.
+
 
 ## PLAGIARISM CHECK:
 
