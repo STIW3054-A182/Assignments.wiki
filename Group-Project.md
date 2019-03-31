@@ -23,7 +23,7 @@ You are required to develop a real-time system using the Java programming langua
 3. Count all the players based on the valid links.
 
 Example of the output is shown below:
-
+```
 | Category | Total |
 |----------|-------|
 | U8L      | 65    |
@@ -31,6 +31,7 @@ Example of the output is shown below:
 | U12L     | 70    |
 | ...      | ...   |
 | TOTAL    | xxxx  |
+```
 
 ---
 ### Display statistics
@@ -40,7 +41,7 @@ Example of the output is shown below:
 3. Count all the players.
 
 Example of the output is shown below:
-
+```
 | State       | Category | Total |
 |-------------|----------|-------|
 | KEDAH       | U10L     | 1     |
@@ -54,6 +55,7 @@ Example of the output is shown below:
 | ...         | ...      | ...   |
 |             | TOTAL    | XXX   |
 | GRAND TOTAL |          | XXX   |
+```
 
 ---
 ### Display all players from KEDAH:
@@ -62,7 +64,7 @@ Example of the output is shown below:
 2. Sort the result based on the winning points and category.
 
 Example of the output is shown below:
-
+```
 | Rk | SNo | Name                        | Rtg  | State | Pts | Category |
 |----|-----|-----------------------------|------|-------|-----|----------|
 | 19 | 17  | Rosli Iman Hasif            | 1031 | KEDAH | 5.0 | U10L     |
@@ -70,6 +72,7 @@ Example of the output is shown below:
 | 9  | 24  | Ismadi Adzreal Haikal       | 0    | KEDAH | 5.0 | U18L     |
 | 22 | 24  | Teh Rui Zhe                 | 1377 | KEDAH | 4.5 | U16L     |
 | .. | ..  | ...                         | ..   | ..    | ..  | ..       |
+```
 
 ---
 ### Display all `TOP 3` players from each category.
@@ -77,8 +80,8 @@ Example of the output is shown below:
 1. The value of 3 MUST be read from the properties file.
    
 Example of the output is shown below:
-
-##### Final Ranking after 8 Rounds (U8L)
+```
+Final Ranking after 8 Rounds (U8L)
 
 | Rk | SNo | Name          | Rtg  | State        | Pts | Category |
 |----|-----|---------------|------|--------------|-----|----------|
@@ -86,7 +89,7 @@ Example of the output is shown below:
 | 2  | 8   | Balan Praneal | 0    | N.SEMBILAN   | 6.0 | U8L      |
 | 3  | 13  | Khaw Eu Ming  | 0    | PULAU PINANG | 6.0 | U8L      |
 
-##### Final Ranking after 8 Rounds (U10L)
+Final Ranking after 8 Rounds (U10L)
 
 | Rk | SNo | Name                     | Rtg  | State        | Pts | Category |
 |----|-----|--------------------------|------|--------------|-----|----------|
@@ -94,7 +97,8 @@ Example of the output is shown below:
 | 2  | 7   | Muhd Ridzuan Ariel Redza | 1216 | PAHANG       | 6.5 | U10L     |
 | 3  | 4   | Yee Hao Loong            | 1300 | SELANGOR     | 6.5 | U10L     |
 
-##### .....
+.....
+```
 
 ---
 ### Count the winning points:
@@ -104,7 +108,7 @@ Example of the output is shown below:
 3. Count all the points.
 
 Example of the output is shown below:
-
+```
 | State       | Category | Total |
 |-------------|----------|-------|
 | KEDAH       | U10L     | 1     |
@@ -118,6 +122,19 @@ Example of the output is shown below:
 | ...         | ...      | ...   |
 |             | TOTAL    | XXX   |
 | GRAND TOTAL |          | XXX   |
+```
+
+---
+### Display a player result:
+
+1. The player's name MUST be read from the properties file.
+
+Example of the output is shown below:
+```
+| Rk | SNo | Name                        | Rtg  | State | Pts | Category |
+|----|-----|-----------------------------|------|-------|-----|----------|
+| 19 | 17  | Rosli Iman Hasif            | 1031 | KEDAH | 5.0 | U10L     |
+```
 
 ---
 ### NOTES:
@@ -132,6 +149,7 @@ path=/Users/zhamricheani/Desktop/
 textFile=URL.txt
 state=KEDAH
 top=3
+player=Rosli Iman Hasif
 ```
 > You may add more properties if required.
 
